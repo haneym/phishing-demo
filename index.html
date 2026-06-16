@@ -1,25 +1,110 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Phishing Detector Demo</title>
+    <title>PhishCat Demo</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #e0f2fe, #fce7f3);
+            color: #1f2937;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 60px auto;
+            padding: 30px;
+            text-align: center;
+        }
+
+        .card {
+            background: white;
+            border-radius: 20px;
+            padding: 35px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+        }
+
+        h1 {
+            font-size: 38px;
+            margin-bottom: 10px;
+            color: #1d4ed8;
+        }
+
+        .subtitle {
+            font-size: 16px;
+            color: #6b7280;
+            margin-bottom: 30px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 18px;
+            margin-top: 25px;
+        }
+
+        .btn {
+            display: block;
+            padding: 18px;
+            border-radius: 14px;
+            text-decoration: none;
+            font-weight: bold;
+            background: #eff6ff;
+            color: #1d4ed8;
+            border: 2px solid #bfdbfe;
+            transition: 0.2s;
+        }
+
+        .btn:hover {
+            background: #dbeafe;
+            transform: translateY(-3px);
+        }
+
+        .danger {
+            background: #fff1f2;
+            color: #be123c;
+            border-color: #fecdd3;
+        }
+
+        .danger:hover {
+            background: #ffe4e6;
+        }
+
+        .footer {
+            margin-top: 25px;
+            font-size: 13px;
+            color: #6b7280;
+        }
+    </style>
 </head>
+
 <body>
+    <div class="container">
+        <div class="card">
+            <h1>🐱🛡️ PhishCat Demo</h1>
 
-<h1>Phishing Detector Demo Website</h1>
+            <p class="subtitle">
+                Real-time Dynamic Web Component Integrity Verification for Anti-Phishing
+            </p>
 
-<p>
-This website is created for FYP phishing detection simulation.
-</p>
+            <p>
+                This website is created to demonstrate phishing detection scenarios
+                for the browser extension prototype.
+            </p>
 
-<h2>Testing Scenarios</h2>
+            <div class="grid">
+                <a class="btn" href="safe.html">✅ Safe Website Test</a>
+                <a class="btn danger" href="phishing-form.html">🚨 Phishing Form Test</a>
+                <a class="btn danger" href="iframe-test.html">🧩 Iframe Test</a>
+                <a class="btn danger" href="dynamic-test.html">⚡ Dynamic Attack Test</a>
+                <a class="btn danger" href="combined-attack.html">🔥 Combined Attack Test</a>
+            </div>
 
-<ul>
-    <li><a href="safe.html">Safe Website Test</a></li>
-    <li><a href="phishing-form.html">Phishing Form Test</a></li>
-    <li><a href="iframe-test.html">Iframe Test</a></li>
-    <li><a href="dynamic-test.html">Dynamic Attack Test</a></li>
-    <li><a href="combined-attack.html">Combined Attack Test</a></li>
-</ul>
-
+            <div class="footer">
+                FYP Prototype | Browser Extension-Based Phishing Detection
+            </div>
+        </div>
+    </div>
 </body>
 </html>
